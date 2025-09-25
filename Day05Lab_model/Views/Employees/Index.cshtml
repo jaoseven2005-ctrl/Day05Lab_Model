@@ -1,0 +1,32 @@
+﻿@model List<Day05Lab_model.Models.Employee>
+
+<div class="container">
+    <h2>Danh sách nhân viên</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Họ tên</th>
+                <th>Giới tính</th>
+                <th>Email</th>
+                <th>Lương</th>
+                <th>Trạng thái</th>
+                <th>Chi tiết</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Id</td>
+                    <td>@item.FullName</td>
+                    <td>@item.Gender</td>
+                    <td>@item.Email</td>
+                    <td>@item.Salary</td>
+                    <td>@(item.Status ? "Active" : "Inactive")</td>
+                    <td><a class="btn btn-info" href="/Employees/Details/@item.Id">Xem</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,19 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="~/css/site.css" />
+    <title>@ViewData["Title"] - Employee Management</title>
+</head>
+<body>
+    <div>
+        <h1>Employee Management</h1>
+        <nav>
+            <a href="/">Home</a><a href="/Employees">Employees</a>
+        </nav>
+        <hr />
+        <div>
+            @RenderBody()
+        </div>
+    </div>
+</body>
+</html>
